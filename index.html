@@ -561,7 +561,7 @@
     const today = new Date().toISOString().split('T')[0];
     document.querySelectorAll('input[type="date"]').forEach(i => i.setAttribute('min', today));
     document.getElementById('quickBook').addEventListener('submit', e => { e.preventDefault(); document.getElementById('booking').scrollIntoView({ behavior: 'smooth' }); });
-    document.getElementById('bookingForm').addEventListener('submit', e => { e.preventDefault(); alert('Thank you! Your reservation request has been received. Our team will confirm within 2 hours.'); e.target.reset(); });
+    document.getElementById('bookingForm').addEventListener('submit', e => { e.preventDefault(); alert('Demo form: no reservation request has been sent or confirmed.'); e.target.reset(); });
   </script>
 </body>
 </html>
